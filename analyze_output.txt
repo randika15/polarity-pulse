@@ -1,0 +1,11 @@
+Analyzing Polarity Pulse...                                     
+
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\gate.dart:8:43 - deprecated_member_use
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\gate_spawner.dart:8:42 - deprecated_member_use
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\player.dart:11:43 - deprecated_member_use
+  error - Classes can only mix in mixins and classes - lib\game\polarity_pulse_game.dart:10:71 - mixin_of_non_class
+warning - The method doesn't override an inherited method - lib\game\polarity_pulse_game.dart:29:8 - override_on_non_overriding_member
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\starfield.dart:24:41 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+7 issues found. (ran in 3.9s)
